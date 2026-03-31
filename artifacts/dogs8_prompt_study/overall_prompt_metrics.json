@@ -1,0 +1,9 @@
+{
+  "eval_split": "test",
+  "num_classes": 8,
+  "num_prompts": 40,
+  "overall_top1_accuracy": 0.975,
+  "overall_top5_recall": 1.0,
+  "overall_avg_top5_correct_count": 4.85,
+  "overall_avg_score_gap": 0.08191517144441604
+}

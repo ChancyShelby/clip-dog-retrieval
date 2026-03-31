@@ -1,0 +1,9 @@
+﻿breed_en,breed_display,prompt_count,avg_top1_accuracy,avg_top5_recall,avg_top5_correct_count,avg_first_hit_rank,avg_score_gap,best_prompt_by_gap
+n02088364-beagle,Beagle,5,1.0,1.0,5.0,1.0,0.08782042562961578,a small hound dog beagle
+n02099601-golden_retriever,Golden Retriever,5,1.0,1.0,5.0,1.0,0.06457593441009521,a golden long-haired retriever dog
+n02099712-labrador_retriever,Labrador Retriever,5,0.8,1.0,4.0,1.4,0.05741664469242096,a photo of a labrador retriever
+n02106166-border_collie,Border Collie,5,1.0,1.0,5.0,1.0,0.08914975821971893,a black and white border collie dog
+n02106662-german_shepherd,German Shepherd,5,1.0,1.0,5.0,1.0,0.07555327713489532,a police dog german shepherd
+n02110185-siberian_husky,Siberian Husky,5,1.0,1.0,4.8,1.0,0.07483165562152863,a photo of a siberian husky
+n02111889-samoyed,Samoyed,5,1.0,1.0,5.0,1.0,0.11005835831165314,a white fluffy samoyed dog
+n02112018-pomeranian,Pomeranian,5,1.0,1.0,5.0,1.0,0.09591531753540039,a toy dog pomeranian

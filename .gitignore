@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data / cache
+tfds_data/
+data/dogs8/images/
+
+# Ignore heavy index artifacts
+artifacts/dogs8_index/
+
+# Optional local env
+venv/
+.env/

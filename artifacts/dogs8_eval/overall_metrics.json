@@ -1,0 +1,8 @@
+{
+  "eval_split": "test",
+  "num_classes": 8,
+  "top1_accuracy": 1.0,
+  "top5_recall": 1.0,
+  "avg_top5_correct_count": 5.0,
+  "avg_score_gap": 0.0790505763143301
+}
